@@ -49,6 +49,14 @@ Every repository is published open-source so you can download it, run it locally
 
 ---
 
+### About Me
+
+* **Who I Am:** I'm **James Edwards** ([@AnxAnd](https://github.com/AnxAnd)), an independent builder based in the United Kingdom. I started Sisstem88 to build focused, local-first desktop software that solves real day-to-day workflow problems without subscriptions, accounts, or clutter.
+* **How I Build:** Every app starts with a workflow gap I run into myself. I define the product direction, calm interface, and local-first standards upfront, then pair with AI-driven coding to rapidly prototype, build, and refine native desktop applications using **Tauri**, **Rust**, and **TypeScript**.
+* **What I Want From Sisstem88:** I want to put genuinely useful, free tools into people's hands while maintaining a transparent portfolio of shipped work — and connect with fellow builders, users, and collaborators along the way.
+
+---
+
 ### Licences and Contributions
 
 Sisstem88 is an independent solo lab, not a commercial software vendor. I build these tools to solve real problems first and share them openly in case they help someone else.
