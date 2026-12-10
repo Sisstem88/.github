@@ -6,12 +6,11 @@
   <img alt="Sisstem88 — Tools and apps built by the people who use them" src="../assets/banner-light.svg" width="100%" />
 </picture>
 
-<br /><br />
+<br />
 
-![Focus](https://img.shields.io/badge/Focus-Local--First-111315?style=flat-square)
-![Philosophy](https://img.shields.io/badge/Built_By-Users-27272a?style=flat-square)
-![Model](https://img.shields.io/badge/Model-Open_Source-3f3f46?style=flat-square)
-![Licence](https://img.shields.io/badge/Licence-GPLv3-52525b?style=flat-square)
+<p align="center">
+  <sub><strong>02 APPS</strong> &nbsp;&middot;&nbsp; <strong>LOCAL-FIRST</strong> &nbsp;&middot;&nbsp; <strong>BUILT BY USERS</strong> &nbsp;&middot;&nbsp; <strong>GPLv3 OPEN SOURCE</strong></sub>
+</p>
 
 </div>
 
