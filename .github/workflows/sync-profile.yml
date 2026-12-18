@@ -1,0 +1,37 @@
+name: Sync Profile README and Banners
+
+on:
+  push:
+    branches: ['main']
+    paths:
+      - 'apps.json'
+      - 'scripts/generate.mjs'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Regenerate READMEs and SVG banners
+        run: node scripts/generate.mjs
+
+      - name: Commit generated changes
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md profile/README.md assets/banner-dark.svg assets/banner-light.svg
+            git commit -m "Regenerate profile READMEs and banners from apps.json"
+            git push
+          fi

@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "topRightLabel": "LOCAL-FIRST · OPEN SOURCE",
+    "footerTagline": "Tools and apps built by the people who use them &mdash; shared openly."
+  },
+  "apps": [
+    {
+      "name": "Parallax",
+      "repo": "Sisstem88/Parallax",
+      "description": "Fast, private desktop business intelligence powered by embedded DuckDB, plain SQL, and single-file HTML exports.",
+      "focus": "Offline BI & Data Modelling",
+      "platforms": "macOS · Windows · Linux",
+      "status": "Active"
+    },
+    {
+      "name": "Apogee",
+      "repo": "Sisstem88/Apogee",
+      "description": "Orbital task and project planner stored in plain `.apogee` JSON files where proximity equals priority.",
+      "focus": "Spatial Task Management",
+      "platforms": "macOS · Windows · Linux · Web",
+      "status": "Active"
+    },
+    {
+      "name": "Loom",
+      "repo": "Sisstem88/Loom",
+      "description": "Spatial DAG AI studio running locally on `llama.cpp` with branch isolation, live sandboxed artefacts, and GGUF model tools.",
+      "focus": "Spatial AI Studio",
+      "platforms": "Linux · macOS · Windows · Web",
+      "status": "Active"
+    }
+  ]
+}

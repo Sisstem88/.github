@@ -1,3 +1,4 @@
+<!-- Generated from apps.json via `npm run generate` — edit apps.json to update apps and banners. -->
 <div align="center">
 
 <picture>
@@ -9,7 +10,7 @@
 <br />
 
 <p align="center">
-  <sub><strong>02 APPS</strong> &nbsp;&middot;&nbsp; <strong>LOCAL-FIRST</strong> &nbsp;&middot;&nbsp; <strong>BUILT BY USERS</strong> &nbsp;&middot;&nbsp; <strong>GPLv3 OPEN SOURCE</strong></sub>
+  <sub><strong>03 APPS</strong> &nbsp;&middot;&nbsp; <strong>LOCAL-FIRST</strong> &nbsp;&middot;&nbsp; <strong>BUILT BY USERS</strong> &nbsp;&middot;&nbsp; <strong>OPEN SOURCE</strong></sub>
 </p>
 
 </div>
@@ -45,13 +46,14 @@ Every repository is published open-source so you can download it, run it locally
 | :--- | :--- | :--- | :--- | :--- |
 | **[Parallax](https://github.com/Sisstem88/Parallax)** | Fast, private desktop business intelligence powered by embedded DuckDB, plain SQL, and single-file HTML exports. | Offline BI &amp; Data Modelling | macOS · Windows · Linux | Active |
 | **[Apogee](https://github.com/Sisstem88/Apogee)** | Orbital task and project planner stored in plain `.apogee` JSON files where proximity equals priority. | Spatial Task Management | macOS · Windows · Linux · Web | Active |
+| **[Loom](https://github.com/Sisstem88/Loom)** | Spatial DAG AI studio running locally on `llama.cpp` with branch isolation, live sandboxed artefacts, and GGUF model tools. | Spatial AI Studio | Linux · macOS · Windows · Web | Active |
 
 ---
 
 ### About Me
 
-* **Who I Am:** I'm **James Edwards** ([@AnxAnd](https://github.com/AnxAnd)), an independent builder based in the United Kingdom. I started Sisstem88 to build focused, local-first desktop software that solves real day-to-day workflow problems without subscriptions, accounts, or clutter.
-* **How I Build:** Every app starts with a workflow gap I run into myself. I define the product direction, calm interface, and local-first standards upfront, then pair with AI-driven coding to rapidly prototype, build, and refine native desktop applications using **Tauri**, **Rust**, and **TypeScript**.
+* **Who I Am:** I'm **James Edwards** ([@AnxAnd](https://github.com/AnxAnd)), an independent builder based in the United Kingdom. I started Sisstem88 to build focused, local-first software that solves real day-to-day workflow problems without subscriptions, accounts, or clutter.
+* **How I Build:** Every app starts with a workflow gap I run into myself. I define the product direction, calm interface, and local-first standards upfront, then pair with AI-driven coding to rapidly prototype, build, and refine local-first applications using **Tauri**, **Rust**, **TypeScript**, and **Node.js**.
 * **What I Want From Sisstem88:** I want to put genuinely useful, free tools into people's hands while maintaining a transparent portfolio of shipped work — and connect with fellow builders, users, and collaborators along the way.
 
 ---
@@ -60,13 +62,13 @@ Every repository is published open-source so you can download it, run it locally
 
 Sisstem88 is an independent solo lab, not a commercial software vendor. I build these tools to solve real problems first and share them openly in case they help someone else.
 
-* **Licences:** Projects here are released under open-source licences such as **GPLv3**. You are free to download, run, study, and modify the software for personal or business use, provided any shared changes stay open under the same terms. Check each repository's `LICENSE` file for exact details.
+* **Licences:** Projects here are released under open-source licences such as **GPLv3** and **MIT**. You are free to download, run, study, and modify the software for personal or business use in line with each project's licence. Check each repository's `LICENSE` file for exact details.
 * **Feedback and Ideas:** If you spot a bug, have an idea to make a tool sharper, or want to share how you adapted something, feel free to open an issue or pull request in the relevant repository.
 
 ---
 
 <div align="center">
 
-*Tools and apps built by the people who use them &mdash; shared openly under GPLv3.*
+*Tools and apps built by the people who use them &mdash; shared openly.*
 
 </div>
