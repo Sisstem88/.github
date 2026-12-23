@@ -27,6 +27,14 @@
       "focus": "Spatial AI Studio",
       "platforms": "Linux · macOS · Windows · Web",
       "status": "Active"
+    },
+    {
+      "name": "Meridian",
+      "repo": "Sisstem88/Meridian",
+      "description": "Vertical-spine process mapping & operational economics studio built with minimal-noise BPMN 2.0, Compare Studio, and Sanzo Wada themes.",
+      "focus": "Process Intelligence & Economics",
+      "platforms": "macOS · Windows · Linux · Web",
+      "status": "Active"
     }
   ]
 }

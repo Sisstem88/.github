@@ -10,7 +10,7 @@
 <br />
 
 <p align="center">
-  <sub><strong>03 APPS</strong> &nbsp;&middot;&nbsp; <strong>LOCAL-FIRST</strong> &nbsp;&middot;&nbsp; <strong>BUILT BY USERS</strong> &nbsp;&middot;&nbsp; <strong>OPEN SOURCE</strong></sub>
+  <sub><strong>04 APPS</strong> &nbsp;&middot;&nbsp; <strong>LOCAL-FIRST</strong> &nbsp;&middot;&nbsp; <strong>BUILT BY USERS</strong> &nbsp;&middot;&nbsp; <strong>OPEN SOURCE</strong></sub>
 </p>
 
 </div>
@@ -47,6 +47,7 @@ Every repository is published open-source so you can download it, run it locally
 | **[Parallax](https://github.com/Sisstem88/Parallax)** | Fast, private desktop business intelligence powered by embedded DuckDB, plain SQL, and single-file HTML exports. | Offline BI &amp; Data Modelling | macOS · Windows · Linux | Active |
 | **[Apogee](https://github.com/Sisstem88/Apogee)** | Orbital task and project planner stored in plain `.apogee` JSON files where proximity equals priority. | Spatial Task Management | macOS · Windows · Linux · Web | Active |
 | **[Loom](https://github.com/Sisstem88/Loom)** | Spatial DAG AI studio running locally on `llama.cpp` with branch isolation, live sandboxed artefacts, and GGUF model tools. | Spatial AI Studio | Linux · macOS · Windows · Web | Active |
+| **[Meridian](https://github.com/Sisstem88/Meridian)** | Vertical-spine process mapping & operational economics studio built with minimal-noise BPMN 2.0, Compare Studio, and Sanzo Wada themes. | Process Intelligence &amp; Economics | macOS · Windows · Linux · Web | Active |
 
 ---
 
